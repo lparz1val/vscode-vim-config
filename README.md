@@ -16,7 +16,7 @@ The leader key is `Space`.
 
 | Keys | Action |
 | --- | --- |
-| `kk`, `kj`, `jk`, `jj` | Return to normal mode |
+| `jk`, `kj` | Return to normal mode |
 | `Ctrl+t` | Focus the terminal |
 
 ### Normal mode
@@ -28,11 +28,24 @@ The leader key is `Space`.
 | `Space H` | Split editor down |
 | `Space w` or `Space q` | Close active editor |
 | `Shift+j` / `Shift+k` | Previous / next buffer |
-| `Space f` | Quick Open |
+| `Space f f` | Quick Open |
+| `Space f g` | Find in files |
+| `Space f s` | Go to symbol in the current file |
+| `Space f w` | Show all workspace symbols |
+| `Space o` / `Space i` | Navigate back / forward |
 | `Space s` | Save |
-| `Space a` | Quick Fix |
+| `g D` | Peek definition |
+| `g r` | Go to references |
+| `g i` | Go to implementation |
+| `Space r` | Rename symbol |
+| `Space c a` | Quick Fix / code actions |
+| `[ d` / `] d` | Previous / next diagnostic |
+| `Space d` | Show hover information |
+| `Space x` | Show Problems panel |
+| `Space /` | Toggle line comment |
+| `Space m` | Format document |
+| `Space g g` | Open Source Control |
 | `Space t` | Focus the terminal |
-| `g h` | Show definition preview hover |
 | `Space p` | Command Palette |
 | `Space e` | Toggle primary sidebar |
 | `Space b` | Toggle auxiliary bar |
@@ -41,7 +54,8 @@ The leader key is `Space`.
 
 | Keys | Action |
 | --- | --- |
-| `<` / `>` | Outdent / indent selected lines |
+| `<` / `>` | Outdent / indent and keep the selection |
+| `p` | Paste without replacing the unnamed register |
 | `Space v` | Split editor |
 | `Space h` | Split editor down |
 | `Space q` | Close active editor |
@@ -50,5 +64,5 @@ The leader key is `Space`.
 
 ## Notes
 
-- System clipboard, incremental search, search highlighting, EasyMotion, and Ctrl-key handling are enabled.
+- System clipboard, incremental search, search highlighting, EasyMotion, surround, visual-star search, highlighted yank, and Ctrl-key handling are enabled.
 - VSCodeVim owns most Ctrl keys, except `Ctrl+a` and `Ctrl+f`, which remain available to VS Code.
